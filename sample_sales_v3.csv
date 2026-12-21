@@ -1,0 +1,8 @@
+order_id,order_date,category,revenue
+1001,2026-01-05,Electronics,120
+1002,2026-01-12,Home,180
+1003,2026-02-06,Electronics,200
+1004,2026-02-14,Home,160
+1005,2026-03-03,Electronics,100
+1006,2026-03-18,Home,180
+1007,2026-03-22,Sports,

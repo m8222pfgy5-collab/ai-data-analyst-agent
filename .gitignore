@@ -1,6 +1,24 @@
+# Python
 .venv/
-.env
-.streamlit/secrets.toml
+venv/
 __pycache__/
+*.pyc
+
+# API Keys and Secrets
+.env
+.env.*
+密钥
+密钥.*
+.streamlit/secrets.toml
+
+# Local Test Files
 empty.csv
 missing_column.csv
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
